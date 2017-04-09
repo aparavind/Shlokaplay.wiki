@@ -34,4 +34,6 @@ the json file is of the following format
 
 when loaded into the app. the app displays one html and simultaneously starts reciting the corresponding shloka.
 
+we can loop the shloka , replay the shloka go to the next shloka etc all can be done
+
 
